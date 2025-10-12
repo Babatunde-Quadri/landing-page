@@ -1,5 +1,141 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
     font-family: "Roboto", sans-serif;
+}
+
+.top-section,
+footer {
+    background-color: #1f2937;
+}
+
+.site-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 150px;
+    padding: 15px 0;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 150px;
+    padding: 80px 0;
+    gap: 30px;
+}
+
+.hero-main {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-text,
+.header-link {
+    font-size: 18px;
+    color: #e5e7eb;
+    padding: 10px 0;
+}
+
+.header-logo {
+    font-size: 24px;
+    color: #f9faf8;
+    margin-right: auto;
+}
+
+button,
+.call-to-action {
+    background-color: #3882F6;
+    border-radius: 10px;
+    color: #f9faf8;
+}
+
+.title {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+}
+
+.category {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 50px;
+    text-align: center;
+    color: #1f2937;
+}
+img {
+    border-style: solid;
+    border-width: 3px;
+    border-color: #3882F6;
+    border-radius: 5px;
+}
+
+.testimony {
+    background-color: #E5E7EB;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    text-align: justify;
+    padding: 50px 250px 0 250px;
+    font-style: italic;
+}
+
+.customer-name {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+    text-align: end;
+    padding: 10px 280px 48px 0;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 100px;
+    margin: 50px 150px;
+}
+
+
+.hero-image > img {
+    border-style: none;
+}
+
+button {
+    padding: 10px 30px;
+    border-color: #f9faf8;
+}
+
+.browse-vendors {
+    border: 0;
+    padding: 13px 33px;
+}
+
+footer {
+    color: #f9faf8;
+    font-size: 18px;
+    padding: 15px;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: #e5e7eb;
 }
